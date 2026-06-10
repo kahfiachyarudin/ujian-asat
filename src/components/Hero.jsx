@@ -28,7 +28,7 @@ export default function Hero() {
 
         <p className="text-zinc-400 text-lg leading-relaxed max-w-2xl mx-auto">
             Backend Developer and Open Source Enthusiast who enjoys building web
-            applications with Laravel, Node.js, and modern web technologies.
+            applications with GSAP, React.js, and modern web technologies.
             Continuously learning software engineering, exploring backend architecture,
             and contributing to projects that create meaningful impact.
         </p>

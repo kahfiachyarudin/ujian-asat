@@ -5,9 +5,15 @@ export default function Footer() {
         <p>© 2026 Personal Portfolio. All rights reserved.</p>
 
         <div className="flex gap-6 mt-4 md:mt-0">
-          <a href="#">GitHub</a>
-          <a href="#">LinkedIn</a>
-          <a href="#">Twitter</a>
+          <a href="https://github.com/kahfiachyarudin" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+          <a href="https://linkedin.com/in/kahfiachyarudin" target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+          <a href="https://instagram.com/sk3choo" target="_blank" rel="noopener noreferrer">
+            Instagram
+          </a>
         </div>
       </div>
     </footer>
